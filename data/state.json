@@ -19,7 +19,7 @@
   },
   "wallets": {
    "alerted": true,
-   "fails": 19,
+   "fails": 20,
    "last_error": "HTTP 403 su https://eth.blockscout.com/api/v2/addresses/0x5be9a4959308a0d0c7bc0870e319314d8d957dbb/token-transfers?type=ER"
   }
  },
